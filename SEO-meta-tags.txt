@@ -1,0 +1,20 @@
+SEO block (already inside <head> of index.html)
+
+<title>RS Scaffolding – Aluminium Scaffolding Rental in Chennai, Tindivanam & Villupuram</title>
+<meta name="description" content="RS Scaffolding rents aluminium scaffolding up to 24 metres, rental equipment and generators in Chennai, Tindivanam and Villupuram. Call 99945 97097.">
+
+
+
+
+<meta name="keywords" content="scaffolding on rent Chennai, aluminium scaffolding rental Chennai, scaffolding rental Tindivanam, scaffolding rental Villupuram, scaffolding Vadapalani, aluminium scaffolding Chennai, mobile scaffolding tower rental, scaffolding for painting Chennai, generator on rent Chennai, generator rental Tindivanam, generator rental Villupuram, rental equipment Chennai, saram scaffolding Chennai, saram on rent Chennai, saram scaffolding Tindivanam, saram scaffolding Villupuram, சாரம் வாடகைக்கு சென்னை, சாரம் வாடகை திண்டிவனம், சாரம் வாடகை விழுப்புரம், அலுமினியம் சாரம் வாடகைக்கு, RS Scaffolding">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="RS Scaffolding">
+<meta name="geo.region" content="IN-TN"><meta name="geo.placename" content="Vadapalani, Chennai">
+<meta name="theme-color" content="#0c1118">
+<link rel="canonical" href="https://rsscaffolding.co.in/">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="RS Scaffolding"><meta property="og:title" content="RS Scaffolding – Aluminium Scaffolding Rental in Chennai, Tindivanam & Villupuram">
+<meta property="og:description" content="RS Scaffolding rents aluminium scaffolding up to 24 metres, rental equipment and generators in Chennai, Tindivanam and Villupuram. Call 99945 97097."><meta property="og:url" content="https://rsscaffolding.co.in/">
+<meta property="og:image" content="https://rsscaffolding.co.in/img1.jpg"><meta name="twitter:image" content="https://rsscaffolding.co.in/img1.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="RS Scaffolding – Aluminium Scaffolding Rental in Chennai, Tindivanam & Villupuram"><meta name="twitter:description" content="RS Scaffolding rents aluminium scaffolding up to 24 metres, rental equipment and generators in Chennai, Tindivanam and Villupuram. Call 99945 97097.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://rsscaffolding.co.in/#business", "name": "RS Scaffolding", "alternateName": ["RS Scaffolding Chennai", "ஆர்எஸ் சாரம்"], "url": "https://rsscaffolding.co.in/", "logo": "https://rsscaffolding.co.in/img3.png", "image": "https://rsscaffolding.co.in/img1.jpg", "description": "Aluminium scaffolding (saram) on rent up to 24 metres, rental equipment and generators in Chennai, Tindivanam and Villupuram.", "telephone": ["+91-99945-97097", "+91-86089-84845"], "email": "rigsaravanan@gmail.com", "founder": {"@type": "Person", "name": "K. Saravanan"}, "address": {"@type": "PostalAddress", "streetAddress": "No. 7/13, Alagiri Nagar 1st Cross Street (Opp. Valli Kalyana Mandapam)", "addressLocality": "Vadapalani, Chennai", "addressRegion": "Tamil Nadu", "postalCode": "600026", "addressCountry": "IN"}, "areaServed": [{"@type": "City", "name": "Chennai"}, {"@type": "City", "name": "Tindivanam"}, {"@type": "City", "name": "Villupuram"}], "knowsAbout": ["Aluminium scaffolding", "Scaffolding rental", "Generator rental", "Rental equipment"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Rental services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aluminium scaffolding on rent (saram)", "areaServed": ["Chennai", "Tindivanam", "Villupuram"]}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Rental equipment", "areaServed": ["Chennai", "Tindivanam", "Villupuram"]}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Generator on rent", "areaServed": ["Chennai", "Tindivanam", "Villupuram"]}}]}, "contactPoint": {"@type": "ContactPoint", "telephone": "+91-99945-97097", "contactType": "customer service", "areaServed": "IN", "availableLanguage": ["en", "ta"]}}</script>
